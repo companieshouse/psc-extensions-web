@@ -35,7 +35,7 @@
   "license": "MIT",
   "dependencies": {
     "@companieshouse/api-sdk-node": "^2.0.378",
-    "@companieshouse/ch-node-utils": "^2.1.13",
+    "@companieshouse/ch-node-utils": "^3.0.26",
     "@companieshouse/node-session-handler": "^5.2.23",
     "@companieshouse/structured-logging-node": "^2.0.16",
     "@companieshouse/web-security-node": "^4.4.33",
@@ -54,7 +54,7 @@
     "axios": "^1.21.1",
     "cookie-parser": "^1.4.7",
     "express": "^4.22.3",
-    "govuk-frontend": "5.14.0",
+    "govuk-frontend": "6.0.0",
     "helmet": "^7.2.0",
     "http-errors": "^1.8.1",
     "ioredis": "4.31.0",

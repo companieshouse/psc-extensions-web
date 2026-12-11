@@ -52,7 +52,6 @@ njk.addGlobal("PIWIK_EXTENSION_DEADLINE_PASSED_GOAL_ID", process.env.PIWIK_EXTEN
 njk.addGlobal("PIWIK_REQUEST_ANOTHER_EXTENSION_GOAL_ID", process.env.PIWIK_REQUEST_ANOTHER_EXTENSION_GOAL_ID);
 njk.addGlobal("EXTEND_EXTENSION_DEADLINE_URL", process.env.EXTEND_EXTENSION_DEADLINE_URL);
 njk.addGlobal("PIWIK_URL", process.env.PIWIK_URL);
-njk.addGlobal("govukRebrand", true);
 njk.addGlobal("govukFrontendVersion", getGOVUKFrontendVersion());
 
 // If app is behind a front-facing proxy, and to use the X-Forwarded-* headers to determine the connection and the IP address of the client
